@@ -82,6 +82,7 @@ HENSEINOTE・CLIPMIX・GACHALUCK・BOXSCAN は MONSTHUB に入っています。
 
 | リリース | 日付 |
 |---|---|
+| v1.1.0 | 2026-12-30 |
 | v1.0.1 | 2026-12-22 |
 | v1.0.0 | 2026-12-22 |
 
